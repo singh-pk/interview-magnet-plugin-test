@@ -1,0 +1,34 @@
+{
+  "author": {
+    "name": "Interview Magnet"
+  },
+  "description": "Finds jobs that fit you, applies, and reaches out to the people hiring, from your own computer and browser.",
+  "homepage": "https://interview-magnet.pages.dev/",
+  "interface": {
+    "brandColor": "#17784f",
+    "category": "Productivity",
+    "composerIcon": "./assets/icon.svg",
+    "defaultPrompt": "Set up Interview Magnet",
+    "developerName": "Interview Magnet",
+    "displayName": "Interview Magnet (test)",
+    "logo": "./assets/logo.png",
+    "privacyPolicyURL": "https://interview-magnet.pages.dev/privacy",
+    "shortDescription": "Find jobs, apply, and reach the people hiring.",
+    "termsOfServiceURL": "https://interview-magnet.pages.dev/terms",
+    "websiteURL": "https://interview-magnet.pages.dev/"
+  },
+  "keywords": [
+    "jobs",
+    "job search",
+    "career",
+    "outreach",
+    "applications"
+  ],
+  "license": "Proprietary",
+  "mcpServers": "./codex-mcp.json",
+  "name": "interview-magnet-test",
+  "onboardingSkill": "./skills/setup/SKILL.md",
+  "repository": "https://github.com/singh-pk/interview-magnet-plugin-test",
+  "skills": "./skills/",
+  "version": "0.1.3"
+}

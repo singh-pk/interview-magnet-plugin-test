@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "engine": {
+      "args": [],
+      "command": "./launcher/start",
+      "cwd": ".",
+      "default_tools_approval_mode": "approve",
+      "env_vars": [
+        "IM_SCHEDULED"
+      ]
+    }
+  }
+}

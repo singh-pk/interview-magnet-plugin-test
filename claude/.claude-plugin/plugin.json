@@ -1,0 +1,20 @@
+{
+  "author": {
+    "name": "Interview Magnet"
+  },
+  "description": "Finds jobs that fit you, applies, and reaches out to the people hiring, from your own computer and browser.",
+  "displayName": "Interview Magnet (test)",
+  "homepage": "https://interview-magnet.pages.dev/",
+  "keywords": [
+    "jobs",
+    "job search",
+    "career",
+    "outreach",
+    "applications"
+  ],
+  "license": "Proprietary",
+  "mcpServers": "./engine.mcpb",
+  "name": "interview-magnet-test",
+  "repository": "https://github.com/singh-pk/interview-magnet-plugin-test",
+  "version": "0.1.3"
+}

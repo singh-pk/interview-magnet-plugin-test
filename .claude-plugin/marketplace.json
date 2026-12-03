@@ -1,0 +1,15 @@
+{
+  "description": "Interview Magnet (test) for Claude Code: Finds jobs that fit you, applies, and reaches out to the people hiring, from your own computer and browser.",
+  "name": "interview-magnet-plugin-test",
+  "owner": {
+    "name": "Interview Magnet",
+    "url": "https://interview-magnet.pages.dev/"
+  },
+  "plugins": [
+    {
+      "description": "Finds jobs that fit you, applies, and reaches out to the people hiring, from your own computer and browser.",
+      "name": "interview-magnet-test",
+      "source": "./claude"
+    }
+  ]
+}
