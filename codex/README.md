@@ -2,7 +2,7 @@
 
 Interview Magnet finds jobs that fit you, applies, and reaches out to the people hiring, from your own computer and browser. It works inside Claude Code (in the terminal or the Code tab in Claude Desktop) and Codex. You set it up once in about an hour: it turns your resume and other work into confirmed facts, learns which roles and pay you want, and then searches, scores roles, applies and writes to people within limits you set, asking you first whenever you choose approval mode.
 
-Website: https://interview-magnet.pages.dev/
+Website: https://interviewmagnet.app/
 
 ## Install
 
@@ -35,15 +35,15 @@ The installer on the website adds this same plugin to Claude Code and Codex for 
 ## What it runs, sends and fetches
 
 - **The engine on your computer.** The plugin starts the engine installed in `~/.interview-magnet-test` and gives Claude or Codex its tools. The engine keeps everything in that folder: your profile, facts, resume, the roles it found, what it sent and its browser profile with your sign-ins.
-- **Installing the engine.** When the engine is missing, the setup skill asks before it runs the official installer from https://interview-magnet-releases-test.pages.dev (`install.sh` on macOS and Linux, `install.ps1` on Windows). The installer downloads the engine and checks its signature.
+- **Installing the engine.** When the engine is missing, the setup skill asks before it runs the official installer from https://releases-test.interviewmagnet.app (`install.sh` on macOS and Linux, `install.ps1` on Windows). The installer downloads the engine and checks its signature.
 - **Your AI app's provider.** Claude Code or Codex sends what it reads and writes to its provider under your own account, as with anything else you do in it.
 - **License checks.** The engine sends your license key to Dodo Payments, the payment provider, when you activate it and from time to time after that.
-- **Updates.** The engine checks https://interview-magnet-releases-test.pages.dev for a newer signed release at most once an hour while it runs.
-- **Usage stats.** On unless you turn them off. The engine sends PostHog (EU servers) anonymous counts and short codes about how it runs: how runs went and what stopped them, which steps failed, why a license key did not activate, whether the browser or an update failed, and the broad kinds of jobs applied to. With them go a random id made on your computer (not linked to your license), the app version, the operating system and processor, and your country. A failed install sends one note with the system, version and failed step, and no id. Never names, companies, job titles, links, your profile or anything you or an employer wrote. To stop them, ask Interview Magnet to "turn off usage stats", or before installing create an empty file named `telemetry-off` in the `.interview-magnet` folder in your home folder. Details: https://interview-magnet.pages.dev/privacy
+- **Updates.** The engine checks https://releases-test.interviewmagnet.app for a newer signed release at most once an hour while it runs.
+- **Usage stats.** On unless you turn them off. The engine sends PostHog (EU servers) anonymous counts and short codes about how it runs: how runs went and what stopped them, which steps failed, why a license key did not activate, whether the browser or an update failed, and the broad kinds of jobs applied to. With them go a random id made on your computer (not linked to your license), the app version, the operating system and processor, and your country. A failed install sends one note with the system, version and failed step, and no id. Never names, companies, job titles, links, your profile or anything you or an employer wrote. To stop them, ask Interview Magnet to "turn off usage stats", or before installing create an empty file named `telemetry-off` in the `.interview-magnet` folder in your home folder. Details: https://interviewmagnet.app/privacy
 - **The sites it works on.** To find and apply for roles it visits job boards, employers' sites, application forms, search engines and, if you turn those on, LinkedIn, X and your webmail, from your computer and its own browser, as you would.
 
-We don't receive your profile, resume, applications, messages or browsing. Full details: https://interview-magnet.pages.dev/privacy
+We don't receive your profile, resume, applications, messages or browsing. Full details: https://interviewmagnet.app/privacy
 
 ## Support
 
-Terms: https://interview-magnet.pages.dev/terms · Privacy: https://interview-magnet.pages.dev/privacy · Contact: https://interview-magnet.pages.dev/contact
+Terms: https://interviewmagnet.app/terms · Privacy: https://interviewmagnet.app/privacy · Contact: https://interviewmagnet.app/contact

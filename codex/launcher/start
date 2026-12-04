@@ -5,7 +5,7 @@
 # Windows; its source is start.go.
 engine="$HOME/.interview-magnet-test/engine/current/interview-magnet"
 if [ ! -x "$engine" ]; then
-  echo 'Interview Magnet engine not installed. Say "set up Interview Magnet" and it installs it, or see https://interview-magnet.pages.dev/install' >&2
+  echo 'Interview Magnet engine not installed. Say "set up Interview Magnet" and it installs it, or see https://interviewmagnet.app/install' >&2
   exit 1
 fi
 exec "$engine" serve

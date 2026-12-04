@@ -34,7 +34,7 @@ func run() int {
 	}
 	engine := filepath.Join(home, "engine", "current", exe)
 	if _, err := os.Stat(engine); err != nil {
-		fmt.Fprintln(os.Stderr, `Interview Magnet engine not installed. Say "set up Interview Magnet" and it installs it, or see https://interview-magnet.pages.dev/install`)
+		fmt.Fprintln(os.Stderr, `Interview Magnet engine not installed. Say "set up Interview Magnet" and it installs it, or see https://interviewmagnet.app/install`)
 		return 1
 	}
 	cmd := exec.Command(engine, "serve")

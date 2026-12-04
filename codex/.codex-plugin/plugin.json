@@ -3,7 +3,7 @@
     "name": "Interview Magnet"
   },
   "description": "Finds jobs that fit you, applies, and reaches out to the people hiring, from your own computer and browser.",
-  "homepage": "https://interview-magnet.pages.dev/",
+  "homepage": "https://interviewmagnet.app/",
   "interface": {
     "brandColor": "#17784f",
     "category": "Productivity",
@@ -12,10 +12,10 @@
     "developerName": "Interview Magnet",
     "displayName": "Interview Magnet (test)",
     "logo": "./assets/logo.png",
-    "privacyPolicyURL": "https://interview-magnet.pages.dev/privacy",
+    "privacyPolicyURL": "https://interviewmagnet.app/privacy",
     "shortDescription": "Find jobs, apply, and reach the people hiring.",
-    "termsOfServiceURL": "https://interview-magnet.pages.dev/terms",
-    "websiteURL": "https://interview-magnet.pages.dev/"
+    "termsOfServiceURL": "https://interviewmagnet.app/terms",
+    "websiteURL": "https://interviewmagnet.app/"
   },
   "keywords": [
     "jobs",
@@ -30,5 +30,5 @@
   "onboardingSkill": "./skills/setup/SKILL.md",
   "repository": "https://github.com/singh-pk/interview-magnet-plugin-test",
   "skills": "./skills/",
-  "version": "0.1.4"
+  "version": "0.1.6"
 }
