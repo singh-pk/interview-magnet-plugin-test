@@ -16,5 +16,5 @@
   "mcpServers": "./engine.mcpb",
   "name": "interview-magnet-test",
   "repository": "https://github.com/singh-pk/interview-magnet-plugin-test",
-  "version": "0.1.3"
+  "version": "0.1.4"
 }
