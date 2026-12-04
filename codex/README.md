@@ -1,5 +1,7 @@
 # Interview Magnet
 
+> **This is the test channel, for development only.** It installs test builds, which work only with test license keys, not with keys you buy. To use Interview Magnet, install it from https://interviewmagnet.app/install.
+
 Interview Magnet finds jobs that fit you, applies, and reaches out to the people hiring, from your own computer and browser. It works inside Claude Code (in the terminal or the Code tab in Claude Desktop) and Codex. You set it up once in about an hour: it turns your resume and other work into confirmed facts, learns which roles and pay you want, and then searches, scores roles, applies and writes to people within limits you set, asking you first whenever you choose approval mode.
 
 Website: https://interviewmagnet.app/
