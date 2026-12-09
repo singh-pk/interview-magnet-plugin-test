@@ -30,5 +30,5 @@
   "onboardingSkill": "./skills/setup/SKILL.md",
   "repository": "https://github.com/singh-pk/interview-magnet-plugin-test",
   "skills": "./skills/",
-  "version": "0.1.6"
+  "version": "0.1.7"
 }
